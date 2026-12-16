@@ -91,6 +91,29 @@
       font-style: italic;
     }
 
+    .rating {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 18px;
+      color: var(--ink);
+      font-family: "DM Sans", sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .stars {
+      color: #e6d2a2;
+      font-size: 20px;
+      letter-spacing: 0.14em;
+      line-height: 1;
+    }
+
+    .star-empty {
+      color: var(--faint);
+    }
+
     .byline {
       margin-top: 22px;
       padding-top: 18px;
@@ -279,6 +302,10 @@
   <article class="review">
     <header class="top col">
       <h1><em>Alice in Wonderland</em> (2010) Review</h1>
+      <p class="rating" aria-label="4 out of 5 stars">
+        <span class="stars" aria-hidden="true">★★★★<span class="star-empty">☆</span></span>
+        <span>4/5</span>
+      </p>
       <p class="byline"><strong>16 December 2026, Genavive Ramirez</strong></p>
     </header>
 
@@ -353,6 +380,8 @@
     <div class="col">
       <p>On Frabjous Day she slays the Jabberwocky, goes back to London, refuses the marriage, and takes an apprenticeship on her late father’s ship. The London choice was still hers. I finished the film thinking the curveball was a gift. The creative retelling gives the story a quest, the macabre aesthetic lets it indulge in darkness, and the eccentric push keeps her from a disappointing marriage plot. The magic does not drain. Losing your muchness is the real pitfall, and Alice doesn’t lose hers!</p>
       <p>While Burton’s reimagining forces you to chew on its eccentricity and grimness, I’d like to remind you of my favorite saying: good things come to those who wait!</p>
+     <p>Streaming now on Disney+.</p>
+      
     </div>
 
     <figure class="poster">
