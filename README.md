@@ -1,6 +1,6 @@
 # ཐིཋྀ
 - CS student
-- **<3** writing, mentorship, finance, social impact, & design
+- **<3** writing, mentorship, social impact, & design
 - founder of Winged Founders & Fortune Cookie Foundation
 
 # my stack
