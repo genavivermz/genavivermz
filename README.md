@@ -1,7 +1,7 @@
 # ཐིཋྀ
 - CS student
-- **<3** writing, mentorship, social impact, & design
-- founder of Winged Founders & Fortune Cookie Foundation
+- **<3** writing, mentorship, social impact, creativity
+- founder of Winged Founders & Everyday Magic Foundation
 
 # my stack
 - **languages:** python, c++, c#, javascript, HTML/CSS
